@@ -38,7 +38,7 @@ Then sign in: in Claude Code run `/mcp`, pick `getyoutubetranscript` and finish 
 
 ## Pricing
 
-GetYouTubeTranscript is a paid service. New accounts get 100 credits on sign-up, no card needed. Each transcript, search or channel page costs 1 credit, checking your balance costs nothing, and failed calls are never charged. Monthly plans are listed at [getyoutubetranscript.com/pricing](https://getyoutubetranscript.com/pricing).
+GetYouTubeTranscript is a paid service. Each transcript, search or channel page costs 1 credit, checking your balance costs nothing, and failed calls are never charged. Monthly plans are listed at [getyoutubetranscript.com/pricing](https://getyoutubetranscript.com/pricing).
 
 ## What the plugin sends and where
 
