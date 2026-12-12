@@ -8,7 +8,7 @@ The plugin connects Claude to the [GetYouTubeTranscript](https://getyoutubetrans
 
 | Part | What it does |
 | --- | --- |
-| MCP server `getyoutubetranscript` | Remote server at `https://getyoutubetranscript.com/api/mcp` with 13 read-only tools: transcripts, caption languages, YouTube search, channel uploads, Shorts, live streams, playlists, community posts, related videos, channel banners, dislike estimates and your credit balance |
+| MCP server `getyoutubetranscript` | Remote server at `https://getyoutubetranscript.com/api/mcp` with 18 read-only tools: transcripts, caption languages, YouTube search, video details and comments, channel uploads, Shorts, live streams, playlists, community posts, related videos, channel banners, channel stats and growth history, dislike estimates and your credit balance |
 | Skill `youtube-transcript` | Fetches a video's transcript and answers from it: summaries, notes, timestamped quotes, translations |
 | Skill `youtube-research` | Finds videos and channels, browses channels and playlists, and hands the right videos to the transcript skill |
 

@@ -1,6 +1,6 @@
 ---
 name: youtube-research
-description: Use when the user wants to find YouTube videos or channels on a topic, browse a channel's uploads, playlists, Shorts, live streams or community posts, list the videos in a playlist, or research what a creator or topic covers across several videos. Uses the getyoutubetranscript MCP tools.
+description: Use when the user wants to find YouTube videos or channels on a topic, browse a channel's uploads, playlists, Shorts, live streams or community posts, check a channel's lifetime stats or growth over time, list the videos in a playlist, or research what a creator or topic covers across several videos. Uses the getyoutubetranscript MCP tools.
 ---
 
 # YouTube research
@@ -22,6 +22,10 @@ Every tool below costs 1 credit per call or page. Paged tools return a `continua
 | Every video in a playlist | `list_playlist_videos` | `playlist` (URL or id) |
 | Videos related to one video | `get_related_videos` | `video_url` |
 | Channel banner image | `get_channel_banner` | `channel` |
+| How big or old a channel is: exact lifetime views and video count, subscribers, join date, country, links | `get_channel_about` | `channel` |
+| How a channel has grown: daily subscribers, views and video count, oldest first | `get_channel_history` | `channel`, `days` (1-3650, default 365) |
+| A video's stats and metadata (views, likes, upload date, length, tags, description) | `get_video_details` | `video_url` |
+| A video's top comments | `get_video_comments` | `video_url`, `continuation` (with the same `video_url`) |
 | Like and dislike estimate for a video | `get_video_dislikes` | `video_url` |
 | Credits left (free) | `get_credits` | none |
 
@@ -36,5 +40,6 @@ Every tool below costs 1 credit per call or page. Paged tools return a `continua
 ## Limits
 
 - Search results and view counts change over time; give the date you looked when it matters.
+- `get_channel_history` only has data from the first time anyone looked the channel up on getyoutubetranscript.com. For a channel nobody looked up before, the call records today's numbers as the first point and starts tracking it, so tell the user the history begins today.
 - `get_video_dislikes` returns estimates from Return YouTube Dislike, because YouTube no longer publishes dislikes. Say they are estimates when you report them.
 - If a tool reports the account is out of credits, stop and tell the user. Plans are at https://getyoutubetranscript.com/pricing.
