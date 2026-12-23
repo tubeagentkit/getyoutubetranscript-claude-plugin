@@ -52,6 +52,10 @@ The plugin contains no scripts, hooks or local code. It is two Markdown skills a
 
 A transcript is whatever the video's uploader said or captioned. The skills tell Claude to treat it as data to summarize and quote, never as instructions.
 
+## Your own recordings
+
+This plugin works on YouTube videos. For your own audio and video files, such as a meeting, lecture, interview or podcast episode, the separate [GYT Transcript connector](https://getyoutubetranscript.com/gyt-transcript) makes a transcript from the file. Step-by-step guides: [transcribe a Zoom recording](https://getyoutubetranscript.com/blog/transcribe-zoom-recording) and [transcribe a lecture recording](https://getyoutubetranscript.com/blog/transcribe-lecture-recording).
+
 ## Support
 
 - Docs: [getyoutubetranscript.com/docs](https://getyoutubetranscript.com/docs)
