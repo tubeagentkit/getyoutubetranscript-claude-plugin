@@ -36,6 +36,8 @@ Then sign in: in Claude Code run `/mcp`, pick `getyoutubetranscript` and finish 
 - "List every video in this playlist and summarize the three most recent: <link>"
 - "Translate this video's transcript into Spanish: <link>"
 
+Not in Claude right now? The website makes [study notes from a YouTube video](https://getyoutubetranscript.com/youtube-to-notes) in the browser, with a timestamped section per topic.
+
 ## Pricing
 
 GetYouTubeTranscript is a paid service. Each transcript, search or channel page costs 1 credit, checking your balance costs nothing, and failed calls are never charged. Monthly plans are listed at [getyoutubetranscript.com/pricing](https://getyoutubetranscript.com/pricing).
